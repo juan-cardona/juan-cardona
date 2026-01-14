@@ -12,9 +12,15 @@ const config: Config = {
         sans: ['Inter', 'sans-serif'],
       },
       colors: {
-        primary: '#5d6bd4',
+        primary: '#d97706', // Warm amber for Asian cuisine
+        secondary: '#dc2626', // Red accent
+        accent: '#059669', // Green accent
         dark: '#1a1a1a',
         light: '#f9fafb',
+        cream: '#fef3c7',
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
       },
     },
   },
