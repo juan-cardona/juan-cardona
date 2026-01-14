@@ -2,8 +2,14 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Juan Jose Cardona | Data & Analytics Manager',
-  description: 'Data & Analytics Manager in Grupo Bimbo\'s Global Internal Audit department with 6.5+ years delivering audit analytics, risk indicators, and self-serve AI and Analytics tooling at global scale.',
+  title: 'Mog Bistro | Modern Asian Cuisine in Mexico City',
+  description: 'Experience authentic Asian cuisine with a modern twist at Mog Bistro in Mexico City. Featuring Thai, Japanese, Korean fusion dishes and more. Make your reservation today!',
+  keywords: 'asian restaurant, mexico city, thai food, sushi, korean bbq, asian fusion, mog bistro, restaurant cdmx',
+  openGraph: {
+    title: 'Mog Bistro | Modern Asian Cuisine',
+    description: 'Experience the perfect fusion of traditional Asian flavors with contemporary culinary artistry',
+    type: 'website',
+  },
   icons: {
     icon: '/favicon.ico',
   },
@@ -22,7 +28,7 @@ export default function RootLayout({
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         />
       </head>
-      <body className="bg-gray-50 text-gray-800 font-sans antialiased selection:bg-primary selection:text-white">
+      <body className="bg-white text-gray-900 font-sans antialiased selection:bg-primary selection:text-white">
         {children}
       </body>
     </html>
